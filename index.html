@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CivilGuide: click a picture, learn how to get it</title>
+  <meta name="description" content="CivilGuide is a learning app made of clickable pictures. Click anything in a picture and get a step by step picture tutorial on how to get it or make it, from level 1 to level 10.">
+
+  <link rel="icon" href="img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600;7..72,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="inner">
+    <a class="logo" href="#top"><img src="img/logo.svg" alt="">CivilGuide</a>
+    <div class="links">
+      <a href="#about">What it is</a>
+      <a href="#table">The table</a>
+      <a href="#levels">Levels 1 to 10</a>
+      <a href="#preview">Preview</a>
+      <a href="#village">The village</a>
+      <a href="#pictures">The pictures</a>
+      <a href="#status">Status</a>
+    </div>
+    <a class="btn small fire" href="app/index.html">Open the app</a>
+  </div>
+  <div id="scrollbar"></div>
+</nav>
+
+
+<header id="top" class="band dark">
+  <div class="wrap hero">
+    <div>
+      <img class="mark" src="img/logo.svg" alt="CivilGuide logo: a fire, a sprout and a house inside a ring">
+      <h1>Click a picture. Learn how to get it.</h1>
+      <p class="lede">
+        CivilGuide is a learning app made of clickable pictures. Click any item in a picture and you get a
+        step by step picture tutorial on how to get that resource or make it yourself, so a community can
+        build up its technology from the ground up.
+      </p>
+      <div class="actions">
+        <a class="btn fire" href="app/index.html">Open the app</a>
+        <a class="btn" href="#table">Try the table below</a>
+      </div>
+      <p class="facts">Works in any browser. Free. No account. Your progress stays on your device.</p>
+    </div>
+
+    <figure class="plate">
+      <img src="app/scene.jpg" alt="Top-down photo of a young man eating steak at a black table with water, fruit, greens, seeds, nuts, an axe, a knife, a towel and a notebook around him">
+      <div class="pings">
+        <span style="left: 50%; top: 45%"></span>
+        <span style="left: 31%; top: 46%; animation-delay: .8s"></span>
+        <span style="left: 69%; top: 86%; animation-delay: 1.6s"></span>
+      </div>
+      <figcaption>The tutorial world: every object on this table is clickable</figcaption>
+    </figure>
+  </div>
+</header>
+
+
+<section id="about" class="band">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2>A guide to the basics a community runs on</h2>
+      <p class="lede">Everything people need to live, from water and food to cloth and tools, comes from somewhere. CivilGuide shows where.</p>
+      <p>
+        Each screen is a picture full of everyday things. Every item in it can be clicked, and each click opens
+        tutorials made of pictures that explain how to get that item. The layout works like the city screen of a
+        strategy game such as Rise of Kingdoms, where you tap buildings and resources to grow your city.
+        CivilGuide is not a game, though. The skills are real.
+      </p>
+    </div>
+
+    <div class="facts3 reveal">
+      <div><b>Clickable pictures</b><p>You explore by clicking things in an image, not by reading menus.</p></div>
+      <div><b>Levels 1 to 10</b><p>Every item has ten tutorials, from the simplest way to get it up to the best one.</p></div>
+      <div><b>Picture tutorials</b><p>Each tutorial is a short list of steps, and every step has a picture.</p></div>
+      <div><b>Track your progress</b><p>Finish lessons to earn XP and level up from Newcomer to Founder.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section id="table" class="band soft">
+  <div class="wrap">
+    <h2 class="reveal">Try the table</h2>
+    <p class="lede muted reveal">
+      This is the first world in the app, the one you learn on. Hover or tap anything on the table.
+      These are the same click areas the app uses.
+    </p>
+
+    <div class="try">
+      <div class="board">
+        <img src="app/scene.jpg" alt="The tutorial table" width="1254" height="1254">
+        <svg viewBox="0 0 1254 1254" id="areas" aria-label="Objects on the table"></svg>
+      </div>
+
+      <div class="info" aria-live="polite">
+        <span class="pill" id="infopill">Pick something</span>
+        <h3 id="infoname">Click anything on the table</h3>
+        <p id="infotext" class="muted">Each object opens its own set of tutorials in the app.</p>
+        <ol class="ladder" id="infolevels"></ol>
+        <a class="btn fire" id="infolink" href="app/index.html#table">Open the table in the app</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="levels" class="band">
+  <div class="wrap">
+    <h2 class="reveal">Every item has ten levels</h2>
+    <p class="lede muted reveal">
+      Level 1 is the simplest way to get something. It needs no special tools, but it takes the most work and
+      gives the roughest result. Each level up takes more skill and better tools, and gives a better result.
+      Level 10 is the hardest and the best, like a ceramic water filter or a full village water system.
+    </p>
+
+    <div class="tabs" id="tabs" role="tablist"></div>
+
+    <div class="levels-box">
+      <div class="scale" aria-hidden="true">
+        <span>Simple, lots of work</span>
+        <i></i>
+        <span>Hard, best quality</span>
+      </div>
+      <ol class="levelgrid" id="levelgrid"></ol>
+    </div>
+
+    <p class="muted small">
+      Meat, cloth and water have all ten levels written so far. The other objects on the table are next.
+    </p>
+  </div>
+</section>
+
+
+<section id="preview" class="band dark">
+  <div class="wrap">
+    <h2 class="reveal">See the app</h2>
+    <p class="lede reveal">This is the real app running right here. Pick a screen, or click around inside it.</p>
+
+    <div class="screens" id="screens">
+      <button data-page="home" aria-pressed="true">Home and village</button>
+      <button data-page="table" aria-pressed="false">The table</button>
+      <button data-page="obj-glass" aria-pressed="false">Water levels</button>
+      <button data-page="tut-water-9" aria-pressed="false">Level 9 tutorial</button>
+      <button data-page="progress" aria-pressed="false">Progress</button>
+    </div>
+
+    <div class="frame">
+      <div class="framebar"><i></i><i></i><i></i><span id="frameurl">app/index.html#home</span></div>
+      <iframe id="appframe" src="app/index.html#home" title="CivilGuide app preview" loading="lazy"></iframe>
+    </div>
+
+    <div class="three">
+      <div>
+        <h3>Step pictures</h3>
+        <p>Every step in a tutorial has a spot for a picture. Until a picture is made, the step shows where its file goes.</p>
+      </div>
+      <div>
+        <h3>Ready image prompts</h3>
+        <p>Each step comes with a prompt you can copy and paste into an image generator to make that step's picture.</p>
+      </div>
+      <div>
+        <h3>Safety notes</h3>
+        <p>Levels with real risks, like hunting, butchering or treating water with bleach, say so up front.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="village" class="band">
+  <div class="wrap">
+    <h2 class="reveal">The village</h2>
+    <p class="lede muted reveal">
+      The home screen is a village map with six spots to explore. Each spot has key tips and a short course,
+      and finishing lessons fills up your progress.
+    </p>
+    <div class="topics" id="topics"></div>
+  </div>
+</section>
+
+
+<section id="pictures" class="band dark">
+  <div class="wrap two middle">
+    <div class="reveal">
+      <div class="bignum">700<small>pictures, showing thousands of items</small></div>
+    </div>
+    <div class="reveal">
+      <h2>Why the pictures are generated for now</h2>
+      <p>
+        A guide to building a community from the ground up needs about 700 pictures with thousands of items in
+        them. Taking all of those photos isn't possible yet, so this version uses local and paid AI image
+        generation.
+      </p>
+      <p class="muted">If an aid organization funds CivilGuide, the pictures can be replaced with real photoshoots.</p>
+    </div>
+  </div>
+</section>
+
+
+<section id="status" class="band">
+  <div class="wrap">
+    <h2 class="reveal">Where it stands</h2>
+    <div class="timeline reveal">
+      <div class="done">
+        <h3>Done</h3>
+        <ul>
+          <li>The CivilGuide logo</li>
+          <li>The app: home, courses, progress, worlds and settings</li>
+          <li>The table world, with all 26 objects clickable</li>
+          <li id="donecount">Level 1 to 10 tutorials for meat, cloth and water</li>
+        </ul>
+      </div>
+      <div class="next">
+        <h3>Next</h3>
+        <ul>
+          <li>Pictures for every tutorial step</li>
+          <li>Level 1 to 10 tutorials for the rest of the table</li>
+          <li>The village map picture and full course lessons</li>
+          <li>More worlds to explore</li>
+        </ul>
+      </div>
+      <div>
+        <h3>If funded</h3>
+        <ul>
+          <li>Real photoshoots in place of generated pictures</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="band dark">
+  <div class="wrap inner">
+    <a href="#top"><img src="img/logo.svg" alt="CivilGuide, back to top"></a>
+    <p>CivilGuide. Pictures are AI-generated previews for now.</p>
+    <a class="btn small fire" href="app/index.html">Open the app</a>
+  </div>
+</footer>
+
+
+<!-- the site reads the app's own data, so it always matches the app -->
+<script src="app/data.js"></script>
+<script src="app/tutorials.js"></script>
+<script src="app/objects.js"></script>
+<script src="site.js"></script>
+
+</body>
+</html>

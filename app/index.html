@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CivilGuide</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- left sidebar (desktop) -->
+  <aside class="side">
+    <a class="brand" href="#home">
+      <img src="logo.png" alt="">
+      <b>CivilGuide</b>
+      <span>Learn. Build. Thrive.</span>
+    </a>
+
+    <nav class="nav" aria-label="Main" id="sidenav"></nav>
+
+    <a class="card prog" href="#progress">
+      <h3>Your Progress</h3>
+      <div class="ring" id="ring"><i id="ringpct">0%</i></div>
+      <p id="lvl">Level 1</p>
+      <small id="lvlname">Newcomer</small>
+    </a>
+
+    <div class="card quote">
+      <p>“A greater community starts with knowledge.”</p>
+    </div>
+  </aside>
+
+  <main>
+    <!-- top bar on phones -->
+    <header class="mtop card">
+      <a href="#home" class="mbrand">
+        <img src="logo.png" alt="">
+        <span><b>CivilGuide</b><small>Learn. Build. Thrive.</small></span>
+      </a>
+
+      <a href="#progress" class="chip">
+        <svg viewBox="0 0 24 24"><path d="m12 2 3 6.5 7 .8-5.2 4.8 1.5 7L12 17.5 5.7 21l1.5-7L2 9.3l7-.8z"/></svg>
+        <span><b id="mlvl">Level 1</b><i class="bar"><i id="mbar"></i></i><small id="mxp">0 / 500</small></span>
+      </a>
+
+      <a href="#my-settings" class="gear" aria-label="Settings">
+        <svg viewBox="0 0 24 24"><path d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7 7 0 0 0-1.7-1L15 3h-4l-.3 2.9a7 7 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7 7 0 0 0 1.7 1L11 21h4l.3-2.9a7 7 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg>
+      </a>
+    </header>
+
+    <div class="topbar">
+      <div class="card head" id="head">
+        <svg viewBox="0 0 48 48">
+          <circle cx="24" cy="24" r="20" fill="none" stroke="#e8b04a" stroke-width="2"/>
+          <path d="M24 6l4 14 14 4-14 4-4 14-4-14-14-4 14-4z" fill="#f2c25c"/>
+          <circle cx="24" cy="24" r="4" fill="#0a111c"/>
+        </svg>
+        <div>
+          <h1 id="htitle">Build a Self-Sufficient Village</h1>
+          <p id="hsub">Explore the village and learn how it all works!</p>
+        </div>
+      </div>
+
+      <div class="search card" role="search">
+        <svg viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg>
+        <input id="q" type="search" placeholder="Search for a topic..." autocomplete="off" aria-label="Search for a topic">
+        <div class="results" id="results" hidden></div>
+      </div>
+    </div>
+
+    <!-- every page gets drawn in here by app.js -->
+    <div id="view"></div>
+  </main>
+
+  <!-- bottom tabs (phones) -->
+  <nav class="bnav" aria-label="Main" id="bnav"></nav>
+
+</div>
+
+<!-- order matters: content first, then the app -->
+<script src="data.js"></script>
+<script src="tutorials.js"></script>
+<script src="objects.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
